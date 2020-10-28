@@ -22,10 +22,23 @@ NeoJukeProをDiscordと接続するにはDiscord APIに接続するためのト�
 
 取得方法はこちらの[サイト](https://dot-blog.jp/news/discord-bot-token/)が参考になります。
 
+**v1.8.0より特権インテントの許可が必要になりました。**  
+これは新しいDiscord APIの仕様に対応するための変更が行われたためです。  
+現在は暫定的に全てのインテントを有効にする必要があるように設計されていますが  
+今後の変更でPresence Intentは不要になる予定です。  
+引き続きServer Members Intentは使用するため漏れなく有効にしてください。
+
+Discord APIの特権インテントが有効にされたBotは最大参加数に制限があります。  
+これは100に設定されており75を超えるとダッシュボードに通知が表示されます。  
+大概の場合はこれは問題にはなりませんが、  
+一部の大型Botのホストを行うオーナーには追加の手続きが必要になる場合があります。
+
 ### Option: Lavalink
 
 NeoJukeProはLavalinkノードを利用することで音声送信の負荷分散をすることができます。  
 多数のサーバーが利用する大規模なBotを運用する場合におすすめです。  
+NeoModuleで再生ソースを追加した場合Lavalinkにも同様の変更を行う必要があります。  
+NeoModuleが使用可能になった[改造版Lavalink](https://github.com/nafu-at/Lavalink)を配布していますのでそちらをご利用ください。  
 Lavalinkの使い方は[公式リポジトリ](https://github.com/Frederikam/Lavalink)をご覧ください。
 
 ## 起動する
@@ -54,6 +67,13 @@ VisualStudio Codeやnano等のテキストエディタを使用してファイ�
 
 ```shell
 java -jar NeoJukePro.jar debug
+```
+
+もしあなたが自身のサーバーのみで使用することを意図しており、  
+データベースの煩わしいセットアップを回避したい場合は  
+実行コマンドの最後に`nodb`オプションを付けることでデータベース無効化モードで起動することができます。
+```shell
+java -jar NeoJukePro.jar nodb
 ```
 
 ## 追加する
