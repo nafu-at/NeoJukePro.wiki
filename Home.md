@@ -11,6 +11,7 @@ NeoJukeProはDiscordのための多機能音楽Botプログラムです。
 - [x] Java11以降の実行環境
 - [x] MariaDB 5.5以降 若しくは MySQL 5.5以降
 - [x] Discordアカウント
+    + [x] Presence Intent と Server Members Intentを有効にする必要があります。
 
 ## ダウンロード
 
