@@ -76,13 +76,17 @@ SettingsコマンドはBotのギルド固有の設定を変更できます。
 | -------- | ------------------------------------------------------------ | ------ |
 | prefix   | Botがメッセージをコマンドとして認識するための接頭辞を設定します。 | String |
 | robot    | Botからのメッセージをコマンドとして認識する機能の有効無効を切り替えます。 | Bool   |
-| autoplay | キューの最後がYouTube動画の場合、 自動的に関連動画を続けて再生する機能の有効無効を切り替えます。 | Bool   |
+| jukebox | キューの最後がYouTube動画の場合、 自動的に関連動画を続けて再生する機能の有効無効を切り替えます。 | Bool   |
+| lang | Botが表示するメッセージの言語を設定します。 | String |
+| enableSource | 無効化された再生ソースを有効化します。 | String |
+| disableSource | 有効化された再生ソースを無効化します。 | String |
 
 **Settingsコマンドの基本形はコマンドの後ろに変更する設定と設定値を指定します。**
 
 ```
 ;;settings prefix !!
-;;settings autoplay true
+;;settings jukebox true
+;;settings lang ja_JP
 ```
 
 接頭辞を忘れてしまった場合や、他のBotと被っていて操作ができない場合は  
