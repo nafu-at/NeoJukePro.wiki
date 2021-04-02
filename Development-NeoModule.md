@@ -164,8 +164,8 @@ main: "page.nafuchoco.samplemodule.Main"
       <td>
         <ul>
           <li>モジュールを起動するために必要となる、NeoJukeProのバージョンを記載します。</li>
-          <li>MajorVersion.MinorVersion,PatchVersionの形式に則って記載してください。</li>
-          <li>プレリリースバージョンは判定しません。 </li>
+          <li>Semantic Versioning 2.0.0の形式に準拠している必要があります。</li>
+          <li>プレリリースバージョンは判定しません。</li>
         </ul>
       </td>
     </tr>
