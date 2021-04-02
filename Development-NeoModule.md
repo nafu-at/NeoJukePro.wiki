@@ -197,7 +197,7 @@ public class SaimpleModule extends NeoModule {
     }
 }
 ```
-https://javadoc.jitpack.io/com/github/nafu-at/NeoJukePro/2.0.0-Beta1/javadoc/page/nafuchoco/neojukepro/core/module/NeoModule.html
+https://javadoc.jitpack.io/com/github/nafu-at/NeoJukePro/2.0.0/javadoc/page/nafuchoco/neojukepro/core/module/NeoModule.html
 
 ### コマンドの追加
 NoeJukeProはモジュールからコマンドを追加することができます。  
@@ -233,7 +233,7 @@ public class SampleCommand extends CommandExecutor {
         return 0;
     }
 ```
-https://javadoc.jitpack.io/com/github/nafu-at/NeoJukePro/2.0.0-Beta1/javadoc/page/nafuchoco/neojukepro/core/command/ICommandExecutor.html
+https://javadoc.jitpack.io/com/github/nafu-at/NeoJukePro/2.0.0/javadoc/page/nafuchoco/neojukepro/core/command/ICommandExecutor.html
 
 作成したコマンド実行クラスはonEnable内などでNeoJukeProに登録する必要があります。
 ```Java
