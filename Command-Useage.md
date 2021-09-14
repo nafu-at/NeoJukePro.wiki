@@ -1,5 +1,15 @@
 ## コマンドの使い方
 
+### Helpコマンド
+
+Helpコマンドを使用して使用可能なコマンド一覧やコマンドの使用方法を確認できます。
+
+![Help Command 1](https://hideaway.chocotto.studio/wp-content/uploads/2021/09/DiscordPTB_NSJXaKAQwf.png)
+
+**使用方法を表示したいコマンド名を後ろにつけることでコマンドのヘルプを表示できます。**
+
+![Help Command 2](https://hideaway.chocotto.studio/wp-content/uploads/2021/09/DiscordPTB_FdgMMXEGZK.png)
+
 ### Playコマンド
 
 **Playコマンドの基本形はコマンドの後ろにURLを指定します。**
@@ -26,7 +36,7 @@
 
 **PlayコマンドはSearchコマンドで検索した動画を再生する際にも使用します。**
 
-![img](https://nafuchoco.page/wp-content/uploads/2020/07/スクリーンショット-2020-07-15-16.07.00-1024x549.png)
+![Play Command](https://blog.chocotto.studio/wp-content/uploads/2020/07/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2020-07-15-17.08.44-1024x725.jpg)
 
 ### Searchコマンド
 
@@ -51,7 +61,7 @@ Searchコマンドの基本形はコマンドの後ろに検索したいキー�
 ;;search prev
 ```
 
-[![img](https://nafuchoco.page/wp-content/uploads/2020/07/スクリーンショット-2020-07-15-17.08.44-1024x725.jpg)](https://nafuchoco.page/wp-content/uploads/2020/07/スクリーンショット-2020-07-15-17.08.44.jpg)
+![Search Command](https://blog.chocotto.studio/wp-content/uploads/2020/07/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2020-07-15-17.08.44-1024x725.jpg)
 
 ### Interruptコマンド
 
@@ -94,6 +104,12 @@ SettingsコマンドはBotのギルド固有の設定を変更できます。
 
 AutoPlayはBotの設定で関連動画検索機能が有効化されている場合にのみ使用可能です。  
 この機能は多くのAPIリソースを消費するため、常時有効化はおすすめしません。
+
+### Statusコマンド
+
+Statusコマンドは現在のプレイヤーの状態を表示します。
+
+![Status Command](https://hideaway.chocotto.studio/wp-content/uploads/2021/09/DiscordPTB_cgNbv22aVE.png)
 
 ## その他の機能
 
