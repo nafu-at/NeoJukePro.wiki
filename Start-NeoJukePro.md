@@ -28,10 +28,8 @@ NeoJukeProをDiscordと接続するにはDiscord APIに接続するためのト�
 今後の変更でPresence Intentは不要になる予定です。  
 引き続きServer Members Intentは使用するため漏れなく有効にしてください。
 
-Discord APIの特権インテントが有効にされたBotは最大参加数に制限があります。  
-これは100に設定されており75を超えるとダッシュボードに通知が表示されます。  
-大概の場合はこれは問題にはなりませんが、  
-一部の大型Botのホストを行うオーナーには追加の手続きが必要になる場合があります。
+**v2.2.0にてPresence Intentが不要になりました。**  
+またBypassモードが追加されすべての特権を回避できるようになりました。
 
 ### Option: Lavalink
 
@@ -74,6 +72,17 @@ java -jar NeoJukePro.jar debug
 実行コマンドの最後に`nodb`オプションを付けることでデータベース無効化モードで起動することができます。
 ```shell
 java -jar NeoJukePro.jar nodb
+```
+
+もし特権を回避してBotを運用したい場合は  
+実行コマンドの最後に`bypass`オプションを付けることで特権回避モードで起動することができます。
+```shell
+java -jar NeoJukePro.jar bypass
+```
+
+これらの追加オプションは同時に複数を指定することも可能です。
+```shell
+java -jar NeoJukePro.jar nodb bypass
 ```
 
 ## 追加する
