@@ -12,6 +12,11 @@ NeoJukePro本体を依存関係として追加することで開発を始める�
 
 ```XML
 <repositories>
+        <repository>
+            <id>dv8tion</id>
+            <name>m2-dv8tion</name>
+            <url>https://m2.dv8tion.net/releases</url>
+        </repository>
 	<repository>
 	    <id>jitpack.io</id>
 	    <url>https://jitpack.io</url>
@@ -28,6 +33,7 @@ NeoJukePro本体を依存関係として追加することで開発を始める�
 ```
 ```gradle
 repositories {
+        maven { url 'https://m2.dv8tion.net/releases' }
 	maven { url 'https://jitpack.io' }
 }
 
