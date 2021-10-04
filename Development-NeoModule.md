@@ -247,7 +247,7 @@ public class SaimpleModule extends NeoModule {
 
     @Override
     public void onEnable() {
-        registerCommand(new SampleCommand("sample");
+        registerCommand(new SampleCommand("sample"));
     }
 }
 ```
