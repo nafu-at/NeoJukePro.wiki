@@ -90,6 +90,8 @@ SettingsコマンドはBotのギルド固有の設定を変更できます。
 | lang | Botが表示するメッセージの言語を設定します。 | String |
 | enableSource | 無効化された再生ソースを有効化します。 | String |
 | disableSource | 有効化された再生ソースを無効化します。 | String |
+| enableCommandGroup | 無効化されたコマンドグループを有効化します。 | String |
+| disableCommandGroup | 有効化されたコマンドグループを有効化します。 | String |
 
 **Settingsコマンドの基本形はコマンドの後ろに変更する設定と設定値を指定します。**
 
