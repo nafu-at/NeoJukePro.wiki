@@ -1,3 +1,9 @@
+## NeoJukePro v3以降の操作方法
+NeoJukeProのコマンドはv3よりDiscordの機能であるスラッシュコマンドに統合されました。  
+そのため操作方法は大幅に変更されました。  
+現在ドキュメントの更新作業を随時実施しています。  
+コマンドの一覧については [Commands](https://github.com/nafu-at/NeoJukePro/wiki/Commands) を御覧ください。
+
 ## コマンドの使い方
 
 ### Helpコマンド
