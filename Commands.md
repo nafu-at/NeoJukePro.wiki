@@ -4,7 +4,6 @@ NeoJukePro v3 よりスラッシュコマンドに統合されました。
 
 |Command|Description|Permission|
 |--- |--- |--- |
-|help|コマンドのヘルプを表示します。|0|
 |permission|ユーザーのコマンド実行権限を設定します。|252|
 |settings|ギルド固有の設定を変更します。|252|
 |status|プレーヤーの現在の状態を表示します。|0|
