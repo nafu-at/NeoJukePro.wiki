@@ -7,7 +7,7 @@
 NeoJukeProを動作させるためにはJavaの実行環境が必要です。  
 Java11以降Java SEを入手することはできなくなりました。  
 代替手段として[OpenJDK](https://openjdk.java.net/install/)や[Amazon Corretto](https://aws.amazon.com/jp/corretto/)が使用可能です。  
-NeoJukeProのすべてのコードはAmazon Corretto 11で動作することを確認しています。
+NeoJukeProのすべてのコードはAmazon Corretto 17で動作することを確認しています。
 
 ### MySQL or MariaDB
 
