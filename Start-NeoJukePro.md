@@ -92,7 +92,7 @@ java -jar NeoJukePro.jar nodb bypass
 パーミッションは特別な理由がない場合、`8192`を推奨しています。
 
 ```
-https://discord.com/oauth2/authorize?client_id=INSERT_CLIENT_ID_HERE&scope=bot&permissions=8192
+https://discord.com/oauth2/authorize?client_id=INSERT_CLIENT_ID_HERE&scope=bot%20applications.commands&permissions=8192
 ```
 
 作成したURLにアクセスするとBotを追加するためのページが表示されます。  
